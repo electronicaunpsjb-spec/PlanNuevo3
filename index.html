@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ingeniería Electrónica · Plan de Estudios 2026</title>
+  <meta name="description" content="Mapa interactivo del Plan de Estudios 2026 de Ingeniería Electrónica para ingresantes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="topbar" aria-label="Navegación principal">
+      <a class="institution" href="#inicio" aria-label="Inicio">
+        <img src="assets/escudo-unpsjb.png" alt="Escudo UNPSJB" />
+        <span>Universidad Nacional<br>de la Patagonia San Juan Bosco</span>
+      </a>
+      <div class="nav-actions">
+        <a href="#mapa">Mapa curricular</a>
+        <a href="#resumen">Resumen</a>
+      </div>
+      <a class="faculty" href="#inicio" aria-label="Facultad de Ingeniería">
+        <img src="assets/logo-fi.png" alt="Logo Facultad de Ingeniería UNPSJB" />
+        <span>Facultad<br>de Ingeniería</span>
+      </a>
+    </nav>
+
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Plan de Estudios 2026</p>
+        <h1>Ingeniería Electrónica</h1>
+        <p class="lead">Conocé el recorrido de la carrera de manera interactiva. Tocá cada asignatura para ver sus horas y contenidos mínimos.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#mapa">Explorar asignaturas</a>
+          <a class="btn secondary" href="#resumen">Ver datos principales</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="resumen" class="summary-strip" aria-label="Datos principales del plan">
+      <article><strong>5</strong><span>años de duración</span></article>
+      <article><strong>3800</strong><span>horas totales</span></article>
+      <article><strong>200</strong><span>horas de PPS</span></article>
+      <article><strong>2</strong><span>asignaturas optativas</span></article>
+    </section>
+
+    <section id="mapa" class="planner">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">Mapa curricular</p>
+          <h2>Asignaturas por año y cuatrimestre</h2>
+        </div>
+        <div class="controls">
+          <label class="sr-only" for="search">Buscar asignatura</label>
+          <input id="search" placeholder="Buscar asignatura o tema..." autocomplete="off" />
+          <label class="sr-only" for="yearFilter">Filtrar por año</label>
+          <select id="yearFilter"><option value="all">Todos los años</option></select>
+        </div>
+      </div>
+      <div id="curriculum" class="curriculum"></div>
+    </section>
+  </main>
+
+  <dialog id="modal" class="modal">
+    <button class="close" aria-label="Cerrar">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
